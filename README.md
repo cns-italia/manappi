@@ -11,3 +11,5 @@ Per provarlo in locale:
     npx serve public
 
 Il numero WhatsApp si trova in `public/index.html` in due punti: la costante `WHATSAPP` e il link nella sezione contatti.
+
+Le modifiche caricate su `main` vanno online da sole su https://manappi.netlify.app.
